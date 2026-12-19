@@ -1,0 +1,2 @@
+variant,n_endpoints,n_tested,n_nominal,pct_nominal,n_bh_fdr,survival_pct,median_abs_logOR_visible,median_abs_logOR_all
+rs143383,2469,2469,261,10.6,46,17.6,0.0604,0.0294

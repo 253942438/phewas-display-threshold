@@ -1,0 +1,61 @@
+endpoint	phenotype	in_panel79	OR	CI_low	CI_high	p	adjusted_p_2464	q_within_soft60	visible	direction
+M13_IMPINGEMENT	Impingement syndrome of shoulder	no	0.885	0.811	0.966	0.00635843	0.5104	0.3189	yes	protective
+M13_CALCIFICTEND	Calcific tendinitis of shoulder	yes	0.791	0.658	0.952	0.01293	0.6896	0.3189	yes	protective
+M13_INFTENOSYNOVITIS	Other infective (teno)synovitis	yes	2.407	1.168	4.963	0.0172822	0.6896	0.3189	yes	risk
+M13_ADHCAPSULITIS	Adhesive capsulitis of shoulder	yes	0.89	0.802	0.987	0.0279409	0.7483	0.3189	yes	protective
+M13_ACHILLESTEND	Achilles tendinitis	yes	0.868	0.759	0.991	0.0370212	0.8441	0.3189	yes	protective
+M13_TORTICOLLIS	Torticollis	no	0.697	0.495	0.981	0.0387436	0.8487	0.3189	yes	protective
+M13_FIBROBLASTNAS	Other fibroblastic disorders	yes	2.218	1.037	4.744	0.0399779	0.8492	0.3189	yes	risk
+M13_MENISCUSDERANGEMENTS	Meniscus derangement	yes	0.947	0.898	0.998	0.0425187	0.8652	0.3189	yes	protective
+M13_ENTESOPATHYOTH	Other enthesopathies	yes	1.077	1.0	1.16	0.0496467	0.9162	0.331	yes	risk
+M13_DIFFASCITIS	Diffuse (eosinophilic) fasciitis	yes	0.362	0.107	1.224	0.102211	0.9162	0.6112	no	protective
+M13_DEQUERVAIN	Radial styloid tenosynovitis [de Quervain]	yes	1.159	0.961	1.398	0.122584	0.9162	0.6112	no	risk
+M13_ENTESOPATHYNAS	Other/unspecified enthesopathies, not elsewhere classified	yes	1.118	0.967	1.292	0.131947	0.9162	0.6112	no	risk
+M13_MEDIALEPICOND	Medial epicondylitis	yes	1.185	0.943	1.49	0.144926	0.9162	0.6112	no	risk
+M13_ABSCTENDON	Abscess of tendon sheath	yes	0.637	0.347	1.17	0.145898	0.9162	0.6112	no	protective
+M13_BURSELBOWOTH	Other bursitis of elbow	yes	1.478	0.865	2.524	0.152809	0.9162	0.6112	no	risk
+M13_ROTATORCUFF	Rotator cuff syndrome	yes	1.036	0.985	1.091	0.171324	0.9162	0.6153	no	risk
+M13_NECROFASC	Necrotizing fasciitis	yes	0.609	0.298	1.245	0.174335	0.9162	0.6153	no	protective
+M13_TRANSSYNOVITIS	Transient synovitis	yes	0.723	0.448	1.169	0.185769	0.92	0.6192	no	protective
+M13_SYNOTENDINOTH	Disorders of synovium and tendon in diseases classified elsewhere	yes	1.227	0.891	1.688	0.209873	0.92	0.6323	no	risk
+M13_TENDOSYNOVITISNAS	Other/unspecified synovitis and tenosynovitis	yes	0.924	0.816	1.046	0.210773	0.92	0.6323	no	protective
+M13_SHOULDERNAS	Other shoulder lesions	yes	1.091	0.947	1.258	0.229436	0.92	0.6555	no	risk
+M13_BURSITISKNEEOTH	Other bursitis of knee	yes	1.266	0.851	1.882	0.24427	0.9308	0.6662	no	risk
+M13_DUPUTRYEN	Palmar fascial fibromatosis [Dupuytren]	yes	0.94	0.844	1.047	0.258892	0.9369	0.6754	no	protective
+M13_CALCBURS	Calcium deposit in bursa	yes	1.677	0.622	4.522	0.306784	0.9472	0.6949	no	risk
+M13_GANGLION	Ganglion	yes	1.046	0.958	1.142	0.319564	0.9472	0.6949	no	risk
+M13_TIBIALCOLLATERAL	Tibial collateral bursitis [Pellegrini-Stieda]	yes	0.795	0.506	1.251	0.3222	0.9488	0.6949	no	protective
+M13_TENDONCONTRACT	Oher contracture of tendon (sheath)	yes	0.679	0.309	1.495	0.336982	0.9488	0.6949	no	protective
+M13_INFBURSA	Infective bursitis	yes	1.135	0.866	1.487	0.359388	0.9488	0.6949	no	risk
+M13_BURSCYSTOTH	Other bursal cyst	yes	1.187	0.82	1.718	0.364842	0.9488	0.6949	no	risk
+M13_SYNOTEND	Disorders of synovium and tendon	yes	1.024	0.971	1.08	0.383466	0.9488	0.6949	no	risk
+M13_BURSOPATHY	Other bursopathies	yes	1.054	0.936	1.186	0.387953	0.9488	0.6949	no	risk
+M13_ENTESOPATHYLOWNAS	Other/unspecified enthesopathies of lower limb, excluding foot	yes	1.073	0.913	1.261	0.389987	0.9488	0.6949	no	risk
+M13_PERONEALTEND	Peroneal tendinitis	yes	1.176	0.81	1.708	0.394129	0.9488	0.6949	no	risk
+M13_PREPATELLARBURSITIS	Prepatellar bursitis	yes	0.913	0.741	1.126	0.396678	0.9488	0.6949	no	protective
+M13_GLUTEALTEND	Gluteal tendinitis	yes	0.904	0.712	1.147	0.40533	0.9488	0.6949	no	protective
+M13_ENTESOPATHYLOW	Enthesopathies of lower limb, excluding foot	yes	0.965	0.884	1.054	0.429426	0.9488	0.699	no	protective
+M13_LATERALEPICOND	Lateral epicondylitis	yes	1.048	0.933	1.176	0.431038	0.9488	0.699	no	risk
+M13_BURSITISHIPOTH	Other bursitis of hip	yes	1.14	0.815	1.593	0.444239	0.9488	0.7014	no	risk
+M13_CALCTENDINITIS	Calcific tendinitis	yes	1.175	0.728	1.897	0.508769	0.9538	0.7602	no	risk
+M13_MULTIFIBRO	Multifocal fibrosclerosis	yes	1.225	0.669	2.241	0.510596	0.9538	0.7602	no	risk
+M13_TROCHANTERICBURSITIS	Trochanteric bursitis	yes	1.04	0.922	1.172	0.524753	0.9545	0.7602	no	risk
+M13_BAKERCYST	Synovial cyst of popliteal space [Baker]	yes	0.95	0.807	1.119	0.542512	0.9545	0.7602	no	protective
+M13_FIBROBLASTIC	Fibroblastic disorders	yes	0.974	0.894	1.061	0.547506	0.9545	0.7602	no	protective
+M13_TRIGGERFINGER	Trigger finger	yes	1.035	0.923	1.159	0.557494	0.9545	0.7602	no	risk
+M13_FIBROMYALGIA	Fibromyalgia	yes	0.959	0.829	1.111	0.577582	0.9571	0.7671	no	protective
+M13_PSOASTEND	Psoas tendinitis	yes	0.828	0.418	1.64	0.588093	0.9609	0.7671	no	protective
+M13_SHOULDERBURSITIS	Bursitis of shoulder	yes	1.08	0.807	1.447	0.603413	0.9616	0.7703	no	risk
+M13_OLECRANONBURSITIS	Olecranon bursitis	yes	0.957	0.798	1.149	0.63762	0.9698	0.7803	no	protective
+M13_SHOULDER	Shoulder lesions	yes	0.99	0.947	1.034	0.638588	0.9698	0.7803	no	protective
+M13_CHRONSYNOVITISHANDWRIST	Chronic crepitant synovitis/bursitis of hand and wrist/periarthritis of wrist	yes	0.914	0.62	1.347	0.650236	0.9743	0.7803	no	protective
+M13_SPONTRUPTSYNOTEND	Spontaneous rupture of synovium and tendon	yes	0.969	0.829	1.131	0.686197	0.9832	0.8073	no	protective
+M13_SYNOHYPERTROPH	Synovial hypertrophy, not elsewhere classified	yes	0.921	0.586	1.445	0.719166	0.9875	0.8298	no	protective
+M13_PATELLARTEND	Patellar tendinitis	yes	1.037	0.743	1.449	0.829175	0.9971	0.9374	no	risk
+M13_SPINENTHES	Spinal enthesopathy	yes	0.977	0.774	1.233	0.846022	0.9996	0.9374	no	protective
+M13_DISSYNOTENDNAS	Other specified/unspecified disorders of synovium and tendon +Other specified/unspecified bursopathies	yes	1.016	0.834	1.239	0.872164	0.9996	0.9374	no	risk
+M13_BICIPITALTEND	Bicipital tendinitis	yes	0.983	0.798	1.211	0.874865	0.9996	0.9374	no	protective
+M13_VILLONODULAR	Villonodular synovitis (pigmented)	yes	1.019	0.607	1.713	0.94198	0.9999	0.9711	no	risk
+M13_PLANTARFASC	Plantar fascial fibromatosis	yes	1.004	0.873	1.156	0.951293	0.9999	0.9711	no	risk
+M13_BURSITISOTH	Other bursitis, not elsewhere classified	yes	1.014	0.632	1.626	0.954876	0.9999	0.9711	no	risk
+M13_SHORTACHILLES	Short Achilles tendon (acquired)	yes	0.999	0.768	1.299	0.993904	0.9999	0.9939	no	protective

@@ -1,0 +1,80 @@
+tissue_class	endpoint	phenotype	OR	CI_low	CI_high	p	FDR
+cartilage_bone	CHRYSTAL_NOS	Other/unspecified crystal arthropathies	0.848	0.449	1.602	0.611	NA
+cartilage_bone	M13_ARTHROPATHIES	Arthropathies	0.992	0.965	1.019	0.55	NA
+cartilage_bone	M13_ARTHROSIS	Arthrosis	1.011	0.976	1.048	0.542	NA
+cartilage_bone	M13_ARTHROSIS_INCLAVO	Artrosis, including avohilmo	1.016	0.985	1.048	0.319	NA
+cartilage_bone	M13_ARTHROSIS_OTH	Other arthrosis	1.035	0.978	1.095	0.234	NA
+cartilage_bone	M13_ARTHROSIS_POLY	Polyarthrosis	1.012	0.915	1.119	0.82	NA
+cartilage_bone	M13_ARTHTROSIS_COX	Coxarthrosis	0.990	0.935	1.048	0.727	NA
+cartilage_bone	M13_ARTHTROSIS_COX_PRIM_HIPSURG	Coxarthrosis, primary, with hip surgery	0.993	0.929	1.061	0.83	NA
+cartilage_bone	M13_ARTHTROSIS_COX_PRIM_ICD10	Coxarthrosis, primary	0.989	0.933	1.047	0.697	NA
+cartilage_bone	M13_CRYSTALARTH	Other crystal arthropathies	0.792	0.550	1.139	0.208	NA
+cartilage_bone	M13_DEFORMDORSO	Deforming dorsopathies	0.941	0.869	1.019	0.132	NA
+cartilage_bone	M13_OSTEOCHONDRO	Osteopathies and chondropathies	1.029	0.972	1.089	0.329	NA
+cartilage_bone	M13_OSTEOPOROSIS	Osteoporosis	1.058	0.966	1.159	0.225	NA
+cartilage_bone	M13_SCOLIOSIS	Scoliosis	1.007	0.867	1.170	0.924	NA
+cartilage_bone	M13_SPINSTENOSIS	Spinal stenosis	0.968	0.911	1.028	0.291	NA
+cartilage_bone	M13_SPONDYLOLISTHESIS	Spondylolisthesis/Spondylolysis	0.908	0.819	1.006	0.0656	NA
+cartilage_bone	M13_SPONDYLOPATHY	Spondylopathies	0.993	0.950	1.038	0.758	NA
+cartilage_bone	M13_SPONDYLOSIS	Spondylosis	1.003	0.946	1.063	0.922	NA
+cartilage_bone	OSTPOPATFRCTURE_POSTEMENO	Postmenopausal osteoporosis with pathological fracture	1.050	0.857	1.288	0.636	NA
+cartilage_bone	PRIM_COXARTHROSIS	Primary coxarthrosis, bilateral	1.041	0.956	1.134	0.356	NA
+cartilage_bone	SCND_OTH_COXARTHROSIS	Other secondary coxarthrosis	1.108	0.851	1.443	0.445	NA
+soft_core	M13_ACHILLESTEND	Achilles tendinitis	0.908	0.791	1.043	0.173	NA
+soft_core	M13_ADHCAPSULITIS	Adhesive capsulitis of shoulder	1.020	0.917	1.135	0.711	NA
+soft_core	M13_BICIPITALTEND	Bicipital tendinitis	0.914	0.739	1.130	0.405	NA
+soft_core	M13_BURSELBOWOTH	Other bursitis of elbow	0.924	0.531	1.606	0.778	NA
+soft_core	M13_BURSITISHIPOTH	Other bursitis of hip	0.964	0.686	1.354	0.833	NA
+soft_core	M13_BURSITISKNEEOTH	Other bursitis of knee	0.990	0.660	1.487	0.963	NA
+soft_core	M13_BURSITISOTH	Other bursitis, not elsewhere classified	0.825	0.508	1.341	0.438	NA
+soft_core	M13_BURSOPATHY	Other bursopathies	0.869	0.769	0.983	0.0251	NA
+soft_core	M13_CALCIFICTEND	Calcific tendinitis of shoulder	0.823	0.682	0.995	0.0441	NA
+soft_core	M13_CALCTENDINITIS	Calcific tendinitis	0.942	0.573	1.550	0.815	NA
+soft_core	M13_CHRONSYNOVITISHANDWRIST	Chronic crepitant synovitis/bursitis of hand and wrist/periarthritis of wrist	1.092	0.732	1.628	0.667	NA
+soft_core	M13_DEQUERVAIN	Radial styloid tenosynovitis [de Quervain]	1.111	0.919	1.342	0.277	NA
+soft_core	M13_DISSYNOTENDNAS	Other specified/unspecified disorders of synovium and tendon +Other specified/unspecified bursopathies	0.945	0.767	1.164	0.594	NA
+soft_core	M13_DUPUTRYEN	Palmar fascial fibromatosis [Dupuytren]	1.026	0.916	1.149	0.662	NA
+soft_core	M13_ENTESOPATHYLOW	Enthesopathies of lower limb, excluding foot	0.978	0.893	1.071	0.631	NA
+soft_core	M13_ENTESOPATHYLOWNAS	Other/unspecified enthesopathies of lower limb, excluding foot	1.107	0.938	1.307	0.229	NA
+soft_core	M13_ENTESOPATHYNAS	Other/unspecified enthesopathies, not elsewhere classified	1.013	0.872	1.178	0.864	NA
+soft_core	M13_ENTESOPATHYOTH	Other enthesopathies	0.998	0.925	1.077	0.963	NA
+soft_core	M13_FIBROBLASTIC	Fibroblastic disorders	0.999	0.914	1.092	0.982	NA
+soft_core	M13_GLUTEALTEND	Gluteal tendinitis	0.948	0.740	1.215	0.673	NA
+soft_core	M13_LATERALEPICOND	Lateral epicondylitis	0.998	0.886	1.124	0.971	NA
+soft_core	M13_MEDIALEPICOND	Medial epicondylitis	1.032	0.817	1.303	0.794	NA
+soft_core	M13_MENISCUSDERANGEMENTS	Meniscus derangement	0.966	0.915	1.020	0.216	NA
+soft_core	M13_OLECRANONBURSITIS	Olecranon bursitis	1.086	0.899	1.312	0.39	NA
+soft_core	M13_PATELLARTEND	Patellar tendinitis	1.058	0.746	1.499	0.752	NA
+soft_core	M13_PERONEALTEND	Peroneal tendinitis	1.002	0.687	1.461	0.992	NA
+soft_core	M13_PLANTARFASC	Plantar fascial fibromatosis	1.000	0.866	1.155	0.998	NA
+soft_core	M13_PREPATELLARBURSITIS	Prepatellar bursitis	1.060	0.853	1.319	0.598	NA
+soft_core	M13_PSOASTEND	Psoas tendinitis	1.701	0.822	3.523	0.152	NA
+soft_core	M13_ROTATORCUFF	Rotator cuff syndrome	0.972	0.922	1.025	0.294	NA
+soft_core	M13_SHORTACHILLES	Short Achilles tendon (acquired)	0.819	0.615	1.090	0.17	NA
+soft_core	M13_SHOULDER	Shoulder lesions	0.969	0.926	1.014	0.172	NA
+soft_core	M13_SHOULDERBURSITIS	Bursitis of shoulder	0.988	0.733	1.332	0.939	NA
+soft_core	M13_SHOULDERNAS	Other shoulder lesions	0.846	0.731	0.979	0.025	NA
+soft_core	M13_SPINENTHES	Spinal enthesopathy	1.011	0.795	1.286	0.926	NA
+soft_core	M13_SPONTRUPTSYNOTEND	Spontaneous rupture of synovium and tendon	0.951	0.809	1.118	0.542	NA
+soft_core	M13_SYNOHYPERTROPH	Synovial hypertrophy, not elsewhere classified	1.176	0.737	1.879	0.496	NA
+soft_core	M13_SYNOTEND	Disorders of synovium and tendon	0.973	0.920	1.029	0.337	NA
+soft_core	M13_TENDONCONTRACT	Oher contracture of tendon (sheath)	1.176	0.525	2.634	0.694	NA
+soft_core	M13_TENDOSYNOVITISNAS	Other/unspecified synovitis and tenosynovitis	0.941	0.828	1.070	0.354	NA
+soft_core	M13_TIBIALCOLLATERAL	Tibial collateral bursitis [Pellegrini-Stieda]	0.804	0.506	1.275	0.353	NA
+soft_core	M13_TRIGGERFINGER	Trigger finger	1.003	0.892	1.128	0.958	NA
+soft_core	M13_TROCHANTERICBURSITIS	Trochanteric bursitis	0.870	0.769	0.984	0.0262	NA
+soft_extended	M13_ABSCTENDON	Abscess of tendon sheath	0.809	0.434	1.506	0.503	NA
+soft_extended	M13_BAKERCYST	Synovial cyst of popliteal space [Baker]	0.882	0.745	1.045	0.146	NA
+soft_extended	M13_BURSCYSTOTH	Other bursal cyst	0.831	0.565	1.221	0.346	NA
+soft_extended	M13_CALCBURS	Calcium deposit in bursa	0.857	0.299	2.453	0.773	NA
+soft_extended	M13_DIFFASCITIS	Diffuse (eosinophilic) fasciitis	0.853	0.239	3.042	0.806	NA
+soft_extended	M13_FIBROBLASTNAS	Other fibroblastic disorders	1.509	0.689	3.305	0.304	NA
+soft_extended	M13_FIBROMYALGIA	Fibromyalgia	0.964	0.828	1.122	0.634	NA
+soft_extended	M13_GANGLION	Ganglion	0.994	0.907	1.088	0.889	NA
+soft_extended	M13_INFBURSA	Infective bursitis	0.972	0.733	1.288	0.842	NA
+soft_extended	M13_INFTENOSYNOVITIS	Other infective (teno)synovitis	1.175	0.550	2.508	0.678	NA
+soft_extended	M13_MULTIFIBRO	Multifocal fibrosclerosis	0.708	0.383	1.310	0.272	NA
+soft_extended	M13_NECROFASC	Necrotizing fasciitis	0.945	0.455	1.963	0.88	NA
+soft_extended	M13_SYNOTENDINOTH	Disorders of synovium and tendon in diseases classified elsewhere	0.974	0.700	1.354	0.875	NA
+soft_extended	M13_TRANSSYNOVITIS	Transient synovitis	0.941	0.571	1.551	0.812	NA
+soft_extended	M13_VILLONODULAR	Villonodular synovitis (pigmented)	0.926	0.546	1.569	0.775	NA

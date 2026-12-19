@@ -1,0 +1,3 @@
+variant,n_tests,n_nominal,bh_survivors,by_survivors,c_m,soft_nominal,soft_protective,soft_risk,cart_nominal
+rs4252548 panel79,79,28,21,14,4.953,7,4,3,21
+rs2470187 panel79,79,4,0,0,4.953,4,4,0,0
