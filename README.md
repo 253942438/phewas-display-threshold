@@ -4,7 +4,7 @@ Code and derived results for:
 
 > **Display thresholds in a public GWAS browser inflate apparent tissue-specific signals in phenome-wide scans: a quantitative audit of FinnGen PheWeb**
 
-Release **v1.2**. All versions are archived under the concept DOI `10.5281/zenodo.25338615`; the version DOI is listed on the release page.
+Release **v1.3**. All versions are archived under the concept DOI `10.5281/zenodo.25338615`; the version DOI is listed on the release page.
 
 ## What the study does
 

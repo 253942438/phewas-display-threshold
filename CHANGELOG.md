@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.3 - 2026-12-20
+
+- **Cross-deployment comparison** (`scripts/63`, `66`; Figure 5): of the five public PheWeb deployments,
+  the three that responded (UKB-TOPMed, UKB-SAIGE, FinMetSeq) return every phenotype with its statistic
+  (1,419/1,419, 1,403/1,403, 64/64; largest p = 1.0), whereas FinnGen returns 5.0-10.6%. The threshold is
+  a deployment-level configuration choice. UKB-Neale was unavailable (HTTP 503) and the MGI BioVU
+  dataset does not carry these variants.
+
 ## v1.2 - 2026-12-20
 
 Adds three analyses that answer "is the test family really made of independent tests, and was this a
