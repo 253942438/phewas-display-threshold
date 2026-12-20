@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.2 - 2026-12-20
+
+Adds three analyses that answer "is the test family really made of independent tests, and was this a
+one-off snapshot?":
+
+- **Endpoint dependence quantified** (`scripts/55`, `56`): 156 of the 2,469 endpoints are strict
+  code-level children of another endpoint (83 parents, maximum depth 2); in 23 of those 156 pairs the
+  child has more cases than its parent; ten endpoints explicitly encode an osteoarthritis definition
+  whose case counts sum to 403,213 records drawn from a shared pool.
+- **Reconstruction cost measured**: extracting one variant across all 2,469 endpoints took 810.3 minutes
+  of wall-clock (about 20 s per endpoint, eight threads, including index downloads and retries).
+- **Third release audited** (`scripts/58`): FinnGen R13 (2,754 endpoints) shows the same rule — 5.6% to
+  11.0% of endpoints carry an estimate and the largest displayed p-value is 0.0498.
+- Discussion recommendations condensed into **Table 3**, a reporting checklist.
+
 ## v1.1 - 2026-12-19
 
 Numbers changed relative to v1.0; the conclusions are unchanged in direction.

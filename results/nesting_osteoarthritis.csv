@@ -1,0 +1,11 @@
+phenocode,phenotype,num_cases,parent
+M13_ARTHROSIS_INCLAVO,"Artrosis, including avohilmo",136897,M13_ARTHROSIS
+M13_ARTHROSIS,Arthrosis,101454,
+M13_ARTHROSIS_KNEE,Gonarthrosis,61356,M13_ARTHROSIS
+M13_ARTHROSIS_OTH,Other arthrosis,29554,M13_ARTHROSIS
+M13_ARTHROSIS_KNEE_PRIM_KNEESURG,"Gonarthrosis, primary, with knee surgery",26661,M13_ARTHROSIS_KNEE
+PRIM_KNEEARTHROSIS,"Primary gonarthrosis, bilateral",23582,
+PRIM_COXARTHROSIS,"Primary coxarthrosis, bilateral",11863,
+M13_ARTHROSIS_POLY,Polyarthrosis,8758,M13_ARTHROSIS
+SCND_OTH_KNEEARTHROSIS,Other secondary gonarthrosis,1891,
+SCND_OTH_COXARTHROSIS,Other secondary coxarthrosis,1197,

@@ -1,0 +1,11 @@
+metric,value
+endpoints_total,2469
+endpoints_with_parent,156
+endpoints_with_children,83
+max_depth,2
+roots_nested_trees,2313
+roots_with_children,74
+largest_subtree,22
+largest_root_family,22
+largest_lead_family,229
+n_lead_families,182
